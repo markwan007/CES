@@ -1,0 +1,5 @@
+{
+  "name": "CES Lite Connect",
+  "description": "A low-bandwidth, text-first connection tool for CES exhibitors and visitors. Features instant offline-ready access and simplified contact flows.",
+  "requestFramePermissions": []
+}
